@@ -17,8 +17,9 @@ const EMAIL_RE = /^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/;
 // steps[type=model_output].content[type=text].text
 const GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const GEMINI_MODEL = "gemini-3.8-flash";
-// Backup: another stable Google model; it keeps Google's default thinking level.
-const BACKUP_MODEL = "gemini-3.6-flash";
+// Backup: a lighter stable Google model that is usually less busy (checked in Google's
+// model list on Dec 2, 2026); it keeps Google's default thinking settings.
+const BACKUP_MODEL = "gemini-3.5-flash-lite";
 const CHAT_MAX = 500; // same limit as the chat box
 const REPLY_MAX = 4000;
 // gemini-3.8-flash is asked only once (the free plan allows 20 questions a day).
